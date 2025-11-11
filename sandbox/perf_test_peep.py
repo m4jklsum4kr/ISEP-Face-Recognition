@@ -242,6 +242,6 @@ if __name__ == '__main__':
     K_SAME_PIXEL_VALUES = [] # To fill
     EPSILON_VALUES = [0.01, 0.1, 0.5, 1.0, 5.0, 9.0]
     N_COMPONENTS_RATIOS = [0.25, 0.5, 0.75, 1.0]
-    NUM_EXAMPLES = 1
+    NUM_EXAMPLES = 5
 
     results = perf_test(IMAGE_FOLDER, OUTPUT_FOLDER, EPSILON_VALUES, N_COMPONENTS_RATIOS, NUM_EXAMPLES)
